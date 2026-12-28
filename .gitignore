@@ -1,0 +1,7 @@
+(
+echo __pycache__/
+echo .pytest_cache/
+echo venv/
+echo .venv/
+echo *.pyc
+) > .gitignore
